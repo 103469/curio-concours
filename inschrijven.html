@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inschrijven | Curio Concours 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="kop">
+    <div class="wrap kop-binnen">
+        <a href="index.html" class="logo">
+            <span class="logo-teken">C</span>
+            <span>Curio Concours 2027</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-knop" aria-label="Menu">☰</label>
+        <nav class="menu">
+                            <a href="index.html" class="">Home</a>
+                            <a href="programma.html" class="">Programma</a>
+                            <a href="inschrijven.html" class="actief">Inschrijven</a>
+                            <a href="startlijsten.html" class="">Startlijsten</a>
+                            <a href="uitslagen.html" class="">Uitslagen</a>
+                            <a href="info.html" class="">Info & contact</a>
+                    </nav>
+    </div>
+</header>
+<main class="wrap inhoud">
+
+<div class="paginakop">
+    <h1>Inschrijven</h1>
+    <p>Schrijf je combinatie (ruiter + paard) in voor één of meer rubrieken.</p>
+</div>
+
+    
+    <form method="post" class="formulier">
+        
+        <fieldset>
+            <legend>Ruiter</legend>
+            <div class="rij">
+                <label>Naam <span class="verplicht">*</span>
+                    <input type="text" name="ruiter_naam" required value="">
+                </label>
+                <label>KNHS-nummer <span class="hint">(optioneel)</span>
+                    <input type="text" name="knhs_nummer" value="">
+                </label>
+            </div>
+            <div class="rij">
+                <label>E-mail <span class="verplicht">*</span>
+                    <input type="email" name="email" required value="">
+                </label>
+                <label>Telefoon
+                    <input type="tel" name="telefoon" value="">
+                </label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Paard</legend>
+            <label>Naam van het paard <span class="verplicht">*</span>
+                <input type="text" name="paard_naam" required value="">
+            </label>
+            <div class="rij">
+                <label>Vader <span class="hint">(optioneel)</span>
+                    <input type="text" name="paard_vader" value="">
+                </label>
+                <label>Moeder <span class="hint">(optioneel)</span>
+                    <input type="text" name="paard_moeder" value="">
+                </label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Rubrieken <span class="verplicht">*</span></legend>
+                                        <label class="keuze ">
+                    <input type="checkbox" name="rubrieken[]" value="1"
+                         >
+                    <span>
+                        <strong>Dressuur B - proef B20</strong>
+                        <small>
+                            Zaterdag 17 april 2027 vanaf 09:00 · Ring 1                            · € 17,50                            · 26 plekken vrij                        </small>
+                    </span>
+                </label>
+                            <label class="keuze ">
+                    <input type="checkbox" name="rubrieken[]" value="2"
+                         >
+                    <span>
+                        <strong>Dressuur B - proef B21</strong>
+                        <small>
+                            Zaterdag 17 april 2027 vanaf 11:00 · Ring 1                            · € 17,50                            · 28 plekken vrij                        </small>
+                    </span>
+                </label>
+                            <label class="keuze ">
+                    <input type="checkbox" name="rubrieken[]" value="3"
+                         >
+                    <span>
+                        <strong>Dressuur L1 - proef L1-1</strong>
+                        <small>
+                            Zaterdag 17 april 2027 vanaf 13:30 · Ring 1                            · € 17,50                            · 28 plekken vrij                        </small>
+                    </span>
+                </label>
+                            <label class="keuze ">
+                    <input type="checkbox" name="rubrieken[]" value="4"
+                         >
+                    <span>
+                        <strong>Springen B - 80 cm</strong>
+                        <small>
+                            Zaterdag 17 april 2027 vanaf 09:30 · Ring 2                            · € 15,00                            · 37 plekken vrij                        </small>
+                    </span>
+                </label>
+                            <label class="keuze ">
+                    <input type="checkbox" name="rubrieken[]" value="5"
+                         >
+                    <span>
+                        <strong>Springen L - 100 cm</strong>
+                        <small>
+                            Zaterdag 17 april 2027 vanaf 12:00 · Ring 2                            · € 15,00                            · 38 plekken vrij                        </small>
+                    </span>
+                </label>
+                    </fieldset>
+
+        <label class="keuze">
+            <input type="checkbox" name="akkoord" value="1" >
+            <span>Ik ga akkoord met de huisregels en betaal het inschrijfgeld op de wedstrijddag.</span>
+        </label>
+
+        <div class="knoppen">
+            <button type="submit" class="knop knop-groen">Inschrijving versturen</button>
+        </div>
+    </form>
+
+</main>
+<footer class="voet">
+    <div class="wrap voet-binnen">
+        <div>
+            <strong>Curio Concours 2027</strong><br>
+            Georganiseerd door studenten van Curio Breda
+        </div>
+        <div>
+            concours@voorbeeld.nl · 06-12345678
+        </div>
+    </div>
+</footer>
+<script>
+// Demo: inschrijven werkt alleen op de echte (PHP-)versie
+document.querySelector('form.formulier')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, naam = f.ruiter_naam.value, paard = f.paard_naam.value;
+  const gekozen = [...f.querySelectorAll('input[name="rubrieken[]"]:checked')].map(c => c.closest('label').querySelector('strong').textContent);
+  if (!gekozen.length || !f.akkoord.checked) { alert('Kies een rubriek en ga akkoord met de voorwaarden.'); return; }
+  const nr = 108 + Math.floor(Math.random() * 40);
+  f.outerHTML = `<div class="melding melding-succes">Je inschrijving is ontvangen! (demo, er wordt niets opgeslagen)</div>
+  <div class="kaart" style="max-width:760px"><p>Startnummer: <span class="nummer" style="font-size:20px">${nr}</span></p>
+  <p><strong>${naam.replace(/</g,'&lt;')}</strong> met <strong>${paard.replace(/</g,'&lt;')}</strong></p>
+  <p>Ingeschreven voor:</p><ul>${gekozen.map(g => '<li>' + g + '</li>').join('')}</ul>
+  <div class="knoppen"><a class="knop knop-groen" href="inschrijven.html">Nog een inschrijving</a></div></div>`;
+  window.scrollTo(0, 0);
+});
+</script>
+</body>
+</html>
